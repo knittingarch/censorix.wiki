@@ -9,5 +9,5 @@
 * Complimentary Color: #7e888e
 
 ## Fonts
-Tofino
-Faction
+* Faction Heavy (Logo)
+* Tofino (Text)
