@@ -9,5 +9,5 @@
 * Complimentary Color: #7e888e
 
 ## Fonts
-* Faction Black / Heavy (Logo)
-* Tofino (Text)
+* Faction Black / Heavy (Logo) http://losttype.com/browse/
+* Tofino (Text) http://losttype.com/browse/
