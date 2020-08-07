@@ -9,5 +9,5 @@
 * Complimentary Color: #7e888e
 
 ## Fonts
-* Faction Heavy (Logo)
+* Faction Black / Heavy (Logo)
 * Tofino (Text)
